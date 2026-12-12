@@ -224,17 +224,17 @@
     "url": "https://www.withersrogers.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.withersrogers.com.ico",
     "slug": "withers-and-rogers",
-    "status": "up",
+    "status": "down",
     "uptime": "99.57%",
-    "uptimeDay": "98.08%",
-    "uptimeWeek": "98.37%",
-    "uptimeMonth": "99.39%",
+    "uptimeDay": "98.63%",
+    "uptimeWeek": "98.45%",
+    "uptimeMonth": "99.41%",
     "uptimeYear": "99.12%",
-    "time": 1460,
-    "timeDay": 2844,
-    "timeWeek": 1750,
-    "timeMonth": 1597,
-    "timeYear": 1548,
+    "time": 1459,
+    "timeDay": 2569,
+    "timeWeek": 1716,
+    "timeMonth": 1585,
+    "timeYear": 1547,
     "dailyMinutesDown": {
       "2026-06-25": 234,
       "2026-06-24": 17,
@@ -289,7 +289,7 @@
       "2026-12-08": 35,
       "2026-12-09": 15,
       "2026-12-10": 30,
-      "2026-12-12": 27
+      "2026-12-12": 19
     }
   },
   {
