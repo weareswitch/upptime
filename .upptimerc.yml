@@ -21,12 +21,8 @@ sites:
     url: https://middlelevel.gov.uk
   - name: KitAid
     url: https://kitaid.net
-  - name: McDermotts
-    url: https://www.mcdermotts.co.uk
   - name: INCA
     url: https://www.inca-ltd.org.uk
-  - name: Withers & Rogers
-    url: https://www.withersrogers.com
   - name: Screen4
     url: https://screen4academy.org
   - name: Balls & Boots
