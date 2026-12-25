@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 571,
-    "timeDay": 423,
-    "timeWeek": 577,
-    "timeMonth": 540,
-    "timeYear": 577,
+    "timeDay": 388,
+    "timeWeek": 534,
+    "timeMonth": 538,
+    "timeYear": 576,
     "dailyMinutesDown": {
       "2026-03-25": 25,
       "2026-10-20": 306
@@ -31,11 +31,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 597,
-    "timeDay": 380,
-    "timeWeek": 494,
-    "timeMonth": 499,
-    "timeYear": 558,
+    "time": 596,
+    "timeDay": 377,
+    "timeWeek": 462,
+    "timeMonth": 496,
+    "timeYear": 557,
     "dailyMinutesDown": {}
   },
   {
@@ -50,9 +50,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 918,
-    "timeDay": 663,
-    "timeWeek": 851,
-    "timeMonth": 857,
+    "timeDay": 686,
+    "timeWeek": 798,
+    "timeMonth": 852,
     "timeYear": 924,
     "dailyMinutesDown": {}
   },
@@ -68,9 +68,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 624,
-    "timeDay": 529,
-    "timeWeek": 698,
-    "timeMonth": 697,
+    "timeDay": 547,
+    "timeWeek": 655,
+    "timeMonth": 691,
     "timeYear": 660,
     "dailyMinutesDown": {}
   },
@@ -86,9 +86,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 698,
-    "timeDay": 842,
-    "timeWeek": 835,
-    "timeMonth": 782,
+    "timeDay": 661,
+    "timeWeek": 790,
+    "timeMonth": 784,
     "timeYear": 710,
     "dailyMinutesDown": {
       "2026-08-21": 35
@@ -106,9 +106,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 833,
-    "timeDay": 665,
-    "timeWeek": 856,
-    "timeMonth": 839,
+    "timeDay": 585,
+    "timeWeek": 799,
+    "timeMonth": 836,
     "timeYear": 847,
     "dailyMinutesDown": {
       "2026-03-25": 24,
@@ -126,11 +126,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 804,
-    "timeDay": 426,
-    "timeWeek": 339,
-    "timeMonth": 370,
-    "timeYear": 806,
+    "time": 803,
+    "timeDay": 214,
+    "timeWeek": 308,
+    "timeMonth": 367,
+    "timeYear": 805,
     "dailyMinutesDown": {
       "2026-03-25": 23,
       "2026-10-20": 296
@@ -147,11 +147,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 734,
-    "timeDay": 229,
-    "timeWeek": 178,
-    "timeMonth": 196,
-    "timeYear": 700,
+    "time": 733,
+    "timeDay": 101,
+    "timeWeek": 147,
+    "timeMonth": 197,
+    "timeYear": 697,
     "dailyMinutesDown": {
       "2026-10-20": 295
     }
@@ -167,10 +167,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 850,
-    "timeDay": 686,
-    "timeWeek": 1005,
-    "timeMonth": 956,
+    "time": 851,
+    "timeDay": 669,
+    "timeWeek": 936,
+    "timeMonth": 949,
     "timeYear": 890,
     "dailyMinutesDown": {
       "2026-10-20": 290
@@ -187,11 +187,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
-    "time": 484,
-    "timeDay": 284,
-    "timeWeek": 320,
-    "timeMonth": 305,
-    "timeYear": 491,
+    "time": 483,
+    "timeDay": 267,
+    "timeWeek": 310,
+    "timeMonth": 307,
+    "timeYear": 490,
     "dailyMinutesDown": {
       "2026-05-08": 229,
       "2026-10-20": 289
@@ -209,10 +209,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 657,
-    "timeDay": 292,
-    "timeWeek": 285,
-    "timeMonth": 275,
-    "timeYear": 621,
+    "timeDay": 218,
+    "timeWeek": 297,
+    "timeMonth": 278,
+    "timeYear": 619,
     "dailyMinutesDown": {
       "2026-10-20": 288
     }
@@ -228,11 +228,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 359,
-    "timeDay": 262,
-    "timeWeek": 304,
-    "timeMonth": 292,
-    "timeYear": 358,
+    "time": 358,
+    "timeDay": 98,
+    "timeWeek": 274,
+    "timeMonth": 289,
+    "timeYear": 357,
     "dailyMinutesDown": {
       "2026-09-07": 18
     }
